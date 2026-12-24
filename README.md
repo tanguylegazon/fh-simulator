@@ -1,54 +1,44 @@
 # Frequency Hopping Simulator
 
-## Description
+**Visualize frequency hopping in wireless communications.**
 
-The **Frequency Hopping Simulator** is a student project that simulates the frequency hopping technique used in wireless
-communications. This simulator allows users to visualize and experiment with different configurations of phones and
-frequency bands.
+An interactive student project for exploring how simulated phones move between frequency bands over time.
+
+> [!WARNING]
+> This repository is archived and is no longer actively maintained.
+
+<a href="https://tanguy-bonandrini.fr/simulator">
+  <img alt="Open the Frequency Hopping Simulator — desktop preview" src="https://tanguylegazon.github.io/assets/fh-simulator/readme/preview.png">
+</a>
 
 ## Features
 
-- Adjustment of the number of simulated phones.
-- Adjustment of the number of frequency bands.
-- Choice of the Hopping Sequence Number (HSN)<sup>1</sup>.
-- Control of the hopping speed.
-- Real-time visualization of frequency hopping on a chart.
-
-## Project files
-
-- `index.html`: The main project page.
-- `style.css`: CSS styles for layout and visual elements.
-- `script.js`: JavaScript script for application logic.
-- `assets/`: Directory containing images and icons used in the project.
+- Configurable number of phones and frequency bands.
+- Adjustable hopping sequence number (HSN) and simulation speed.
+- Live frequency chart and visualization of phones around an antenna.
+- Start and pause the simulation at any time.
 
 ## Usage
 
-### Setup
+Use a desktop browser at least 1100 px wide. The controls adjust the simulation parameters; press Space or select Play/Pause to start or stop it.
 
-To use this simulator, you can either:
+> [!NOTE]
+> This is a simplified educational model, not an implementation of the GSM frequency hopping algorithm. HSN 0 cycles through the bands; other values use a deterministic shuffle. Distinct bands are assigned when enough are available.
 
-1. Access the live version at [tanguy-bonandrini.fr/simulator](https://tanguy-bonandrini.fr/simulator).
-2. Clone this repository and open `index.html` in your web browser.
+## Development
 
-> **Note:** This project is not optimized for small screens (less than 1100px wide). Please use a desktop browser for
-> the best experience.
+No build step is required. Clone the repository and serve the static site locally:
 
-### Functionality
+```sh
+git clone https://github.com/tanguylegazon/fh-simulator.git
+cd fh-simulator
+python3 -m http.server --bind 127.0.0.1 8000
+```
 
-- Use the + and - buttons to adjust the number of phones, frequency bands, and HSN value.
-- Use the slider to adjust the frequency hopping speed.
-- Click the Play/Pause button to start or stop the simulation (alternatively, you can press the Space key).
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser. An internet connection is required to load Chart.js.
 
-## License and third-party licenses
+## License
 
-This project is licensed under the terms of the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
 
-This project includes third-party materials, which are distributed under their own respective licenses. See the 
-[THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) file for details.
-
----
-
-<sup>1</sup> The Hopping Sequence Number (HSN) is a parameter used in frequency hopping systems to determine the
-sequence of frequency bands used by the system. This simulator uses a simplified model, not the GSM hopping algorithm:
-HSN 0 cycles through the bands; other values seed a deterministic shuffle at each time slot. Phones receive distinct
-bands when enough bands are available.
+Third-party materials are subject to their respective licenses. See [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) for details.
