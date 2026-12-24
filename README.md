@@ -8,7 +8,11 @@ An interactive student project for exploring how simulated phones move between f
 > This repository is archived and is no longer actively maintained.
 
 <a href="https://tanguy-bonandrini.fr/simulator">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://tanguylegazon.github.io/assets/fh-simulator/readme/preview-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://tanguylegazon.github.io/assets/fh-simulator/readme/preview.png">
   <img alt="Open the Frequency Hopping Simulator — desktop preview" src="https://tanguylegazon.github.io/assets/fh-simulator/readme/preview.png">
+</picture>
 </a>
 
 ## Features
