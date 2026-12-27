@@ -1,0 +1,25 @@
+{
+  "name": "chart.js",
+  "version": "4.5.1",
+  "license": "MIT",
+  "tarball": "https://registry.npmjs.org/chart.js/-/chart.js-4.5.1.tgz",
+  "integrity": "sha512-GIjfiT9dbmHRiYi6Nl2yFCq7kkwdkp1W/lp2J99rX0yo9tgJGn3lKQATztIjb5tVtevcBtIdICNWqlq5+E8/Pw==",
+  "bundledDependencies": {
+    "@kurkle/color": {
+      "version": "0.3.2",
+      "license": "MIT"
+    }
+  },
+  "files": {
+    "assets/vendor/chart.js/chart.umd.min.js": {
+      "source": "package/dist/chart.umd.min.js",
+      "sha256": "48444a82d4edcb5bec0f1965faacdde18d9c17db3063d042abada2f705c9f54a",
+      "bytes": 208522
+    },
+    "assets/vendor/chart.js/chart.umd.min.js.map": {
+      "source": "package/dist/chart.umd.min.js.map",
+      "sha256": "8c328df49d295935c81d64d3b36d6ac1c20c385f1ba5b4df3ec12a26b3d64d9b",
+      "bytes": 967673
+    }
+  }
+}
