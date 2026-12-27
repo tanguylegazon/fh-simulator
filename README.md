@@ -39,7 +39,7 @@ cd fh-simulator
 python3 -m http.server --bind 127.0.0.1 8000
 ```
 
-Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser. An internet connection is required to load Chart.js.
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser.
 
 ## License
 
