@@ -242,7 +242,9 @@ input[type="range"]::-webkit-slider-thumb, input[type="range"]::-moz-range-thumb
 
 footer {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
+    gap: .75rem 1.5rem;
 }
 
 footer > a {
