@@ -34,10 +34,6 @@ input, button {
     transition: background-color var(--transition-duration) ease;
 }
 
-input:focus {
-    outline: none;
-}
-
 button {
     background-color: var(--button-color);
     cursor: pointer;

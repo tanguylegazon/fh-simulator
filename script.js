@@ -72,7 +72,7 @@ decreaseButtons.forEach(button => button.addEventListener('click', decreaseInput
 increaseButtons.forEach(button => button.addEventListener('click', increaseInputValue));
 window.addEventListener('resize', updatePhonesDisplay);
 document.addEventListener('keydown', function (event) {
-    if (event.code === 'Space') {
+    if (event.code === 'Space' && !event.target.closest?.('button, input, select, textarea, a[href], [contenteditable]')) {
         event.preventDefault();
         togglePlayPause();
     }
@@ -188,8 +188,7 @@ function updateSimulationParameters() {
     numberOfPhones = parseInt(numberPhonesInput.value);
     numberOfFrequencies = parseInt(numberFrequenciesInput.value);
     simulationSpeed = parseFloat(speedSlider.value) || 0.5;
-    hsnValue =
-        (hsn.value === '' ? 0 : parseInt(hsn.value)) < 0 ? 0 : (hsn.value === '' ? 0 : parseInt(hsn.value)) > 63 ? 63 : (hsn.value === '' ? 0 : parseInt(hsn.value));
+    hsnValue = Math.min(63, Number(hsn.value.replace(/\D+/g, '')));
     updateInterval = defaultUpdateInterval / simulationSpeed;
 
     // Update the displayed values
